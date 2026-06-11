@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/gortexhq-vscode-gortex-badge.png)](https://mseep.ai/app/gortexhq-vscode-gortex)
+
 # Gortex for VS Code
 
 Graph-aware code intelligence inside VS Code — powered by the
