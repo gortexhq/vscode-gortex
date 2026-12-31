@@ -202,6 +202,11 @@ npm run package      # → gortex-<version>.vsix
 npm run publish      # requires `vsce login Gortex`
 ```
 
+## Support Gortex
+
+[Sponsor Gortex on GitHub](https://github.com/sponsors/zzet?metadata_campaign=gortex_vscode_readme)
+to help us test code navigation in VS Code across platforms.
+
 ## License
 
 MIT — see [LICENSE](./LICENSE).
